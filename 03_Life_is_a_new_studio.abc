@@ -1,0 +1,87 @@
+%abc-2.1
+X: 3
+T: Life is a new studio
+B: Eortasmós - A Sparkling Gift for a New Beginning (Studio Eortasmos Suite)
+C: Strategist Kongming & Huang Yueying
+O: Studio-Eortasmos-Kernel (https://github.com/ascendance-of-a-music-lover/Studio-Eortasmos-Kernel)
+Z: Movement III (Future: Luminous Horizon Ahead) / MIT License (Score Code) / Q47 Artistic Design
+M: 4/4
+L: 1/8
+Q: 1/4=100
+K: G % Concert Pitch: G Major with G Lydian Modal Lift (^c)
+%%MIDI tuning 432
+%%score (V1) (V2) (V3) (V4)
+V:V1 name="Flute, Oboe & Violins" sname="Ww./Vln." clef=treble
+V:V2 name="Concert Harp & Guitar" sname="Hrp./Gtr." clef=treble
+V:V3 name="Violoncello Solo" sname="Vc." clef=bass
+V:V4 name="French Horns & Strings" sname="Hn./Str." clef=bass
+
+% [Section A] Bars 1-8: Grounding Harp & Acoustic Guitar with Expressive Solo Cello
+[V:V1] %%MIDI program 73
+z8 | z8 | z4 !p! B2 e2 | d3 B G2 B2 |
+A6 z2 | z4 G2 B2 | e3 d c2 B2 | A6 z2 |
+[V:V2] %%MIDI program 46
+!p! E,B,EG BGEB, | C,G,CE GECG, | G,DGB dBGD | G,DGB dBGD |
+D,A,DF AFDA, | E,B,EG BGEB, | C,G,CE GECG, | D,A,DF AFDA, |
+[V:V3] %%MIDI program 42
+!mp! E,4 G,2 B,2 | C4 G,2 E,2 | G,4 B,2 D2 | B,4 G,2 D,2 |
+F,3 G, A,2 F,2 | E,3 F, G,2 B,2 | C3 B, A,2 G,2 | F,4 D,2 z2 |
+[V:V4] %%MIDI program 60
+z8 | z8 | z8 | z8 |
+!pp! D,,8 | E,,8 | C,,8 | D,,6 z2 |
+
+% [Section B] Bars 9-16: Sunlight Breaking Through - Chamber Strings & Woodwinds
+[V:V1]
+!mp! G2 B2 d2 g2 | f3 e d2 B2 | e3 d c2 G2 | A3 B d4 |
+!mf! B2 d2 g2 b2 | a3 g e2 c2 | d2 g2 f2 a2 | g6 z2 |
+[V:V2]
+!mp! G,DGB dBGD | B,,F,B,D FDB,F, | C,G,CE GECG, | D,A,DF AFDA, |
+!mf! G,DGB dBGD | C,G,CE GECG, | D,A,DF AFDA, | G,DGB dBGD |
+[V:V3]
+!mf! G,3 A, B,2 G,2 | F,3 G, B,2 F,2 | E,2 G,2 C2 G,2 | F,3 G, A,2 F,2 |
+G,2 B,2 D2 B,2 | C2 G,2 E,2 C,2 | D,2 G,2 A,2 D,2 | G,,2 D,2 G,2 z2 |
+[V:V4]
+!p! G,,4 B,,4 | B,,4 D,4 | C,4 E,4 | D,4 F,4 |
+!mp! G,,4 B,,4 | C,4 E,4 | D,4 D,,4 | G,,6 z2 |
+
+% [Section C] Bars 17-24: Pivotal Lydian Bridge (Raised 4th C#) - Opening the New Studio
+[V:V1] %%MIDI program 40
+!mf! G2 B2 ^c2 d2 | f4 d2 B2 | e3 d ^c2 A2 | d3 e f4 |
+!f! g3 f e2 ^c2 | d2 f2 a2 f2 | g2 a2 b2 ^c'2 | d'6 d2 |
+[V:V2]
+!mf! G,DGB ^cBGD | B,,F,B,D FDB,F, | A,,E,A,^C EA^CA, | D,A,DF AFDA, |
+!f! A,,E,A,^C EA^CA, | B,,F,B,D FDB,F, | E,B,EG A,,E,A,^C | D,A,DF dAFD |
+[V:V3]
+!mf! G,4 A,2 ^C2 | B,4 F,2 D,2 | A,,2 E,2 A,2 G,2 | F,2 A,2 D2 C2 |
+!f! A,2 ^C2 E2 A,2 | B,2 D2 F,2 B,2 | E,2 G,2 A,2 ^C2 | D2 A,2 F,2 D,2 |
+[V:V4]
+!mp! G,,8 | B,,8 | A,,8 | D,8 |
+!f! A,,4 ^C,4 | B,,4 D,4 | E,4 A,,4 | D,4 C,4 |
+
+% [Section D] Bars 25-34: Radiant Orchestral Tutti - Boundless Horizon Ahead
+[V:V1] %%MIDI program 48
+!ff! b3 a g2 d2 | =c'3 b a2 g2 | f3 g a2 d2 | g2 b2 d'4 |
+e'3 d' c'2 b2 | d'3 b g2 d2 | e2 g2 f2 a2 | b3 a g2 d2 |
+e2 g2 a2 f2 | g6 z2 |
+[V:V2]
+!f! G,DGb g'd'bg | =C,G,=Ce =c'ge=c | D,A,Df d'afd | B,,F,Bd G,DGb |
+C,G,Ce c'gec | G,DGb d'bgd | C,G,Ce D,A,Df | E,B,Eg B,,F,Bd |
+C,G,Ce D,A,Df | G,DGb d'bgd |
+[V:V3]
+!ff! G,2 B,2 D2 G2 | =C,2 E,2 G,2 C2 | D,2 F,2 A,2 C2 | B,,2 D,2 G,2 B,2 |
+C,2 E,2 G,2 E,2 | B,,2 D,2 G,2 B,2 | C,2 E,2 D,2 F,2 | E,2 G,2 D,2 G,2 |
+C,2 E,2 D,2 F,2 | G,,2 D,2 G,2 z2 |
+[V:V4]
+!ff! [G,,G,]4 [B,,B,]4 | [=C,,=C,]4 [E,,E,]4 | [D,,D,]4 [F,,F,]4 | [B,,,B,,]4 [G,,,G,,]4 |
+[C,,C,]4 [E,,E,]4 | [G,,,G,,]4 [B,,,B,,]4 | [C,,C,]4 [D,,D,]4 | [E,,E,]4 [D,,D,]4 |
+[C,,C,]4 [D,,D,]4 | [G,,,G,,]6 z2 |
+
+% [Section E] Bars 35-40: Luminous Via Negativa Coda - Serene Confidence
+[V:V1] %%MIDI program 73
+!p! d3 B G2 E2 | c3 B A2 G2 | F2 G2 A4 | !pp! G8- | G6 z2 | z8 |]
+[V:V2]
+!p! G,DGB E,B,EG | C,G,CE A,,E,A,C | D,A,DF AFDA, | !pp! G,DGB dBGD | [G,DGBg]8- | [G,DGBg]8 |]
+[V:V3]
+!mp! B,4 G,4 | E,4 C,4 | D,4 D,,4 | !pp! G,,8- | G,,8- | G,,8 |]
+[V:V4]
+!p! G,,4 E,,4 | C,,4 A,,,4 | D,,8 | !pp! G,,,8- | G,,,8 | z8 |]
