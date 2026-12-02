@@ -1,0 +1,99 @@
+%abc-2.1
+X: 4
+T: Gift for a New Beginning
+B: Eortasmós - A Sparkling Gift for a New Beginning (Studio Eortasmos Suite)
+C: Strategist Kongming & Huang Yueying
+O: Studio-Eortasmos-Kernel (https://github.com/ascendance-of-a-music-lover/Studio-Eortasmos-Kernel)
+Z: Movement IV (And Now: Pushing Your Back Into Action) / MIT License (Score Code) / Q47 Artistic Design
+M: 4/4
+L: 1/8
+Q: 1/4=112
+K: G % Concert Pitch: G Major (112 BPM Propulsive Finale)
+%%MIDI tuning 432
+%%score (V1) (V2) (V3) (V4)
+V:V1 name="Woodwinds & Glockenspiel" sname="Ww./Glock." clef=treble
+V:V2 name="French Horns & Trumpets" sname="Hn./Trp." clef=treble
+V:V3 name="Spiccato Strings & Harp" sname="Str./Hrp." clef=treble
+V:V4 name="Cello, Basses & Timpani" sname="Vc./Cb." clef=bass
+
+% [Section A] Bars 1-6: Heroic Brass Fanfare & Diamond Harp Overture
+[V:V1] %%MIDI program 73
+z4 !f! d2 g2 | b3 a g2 d2 | e2 g2 c'2 b2 |
+a6 d2 | g2 b2 d'2 b2 | a4 d'2 z2 |
+[V:V2] %%MIDI program 60
+!f! D2 G2 A2 B2 | d6 B2 | c3 d e2 c2 |
+d4 A2 D2 | G2 B2 d2 g2 | f4 a2 z2 |
+[V:V3] %%MIDI program 46
+!mf! G,DGB dBGD | G,DGB dBGD | C,G,CE GECG, |
+D,A,DF AFDA, | G,DGB dBGD | D,A,DF dAFD |
+[V:V4] %%MIDI program 42
+!f! G,,2 G,2 F,,2 F,2 | E,,2 E,2 D,,2 D,2 | C,2 E,2 G,2 C,2 |
+D,2 F,2 A,2 D,2 | G,,2 B,,2 D,2 G,2 | D,2 A,,2 D,,2 z2 |
+
+% [Section B] Bars 7-14: Driving String Spiccato & Additive Counterpoint
+[V:V1]
+!mp! z4 B2 d2 | e3 d B2 G2 | c2 B2 A2 G2 | F2 G2 A4 |
+!mf! B2 d2 g2 f2 | e3 d c2 B2 | A2 B2 c2 e2 | d6 z2 |
+[V:V2]
+z8 | z8 | !mp! E4 C4 | D6 z2 |
+!mf! G4 B4 | c4 G4 | F2 G2 A2 G2 | F4 D2 z2 |
+[V:V3] %%MIDI program 48
+!mp! B,2 D2 G2 D2 | B,2 E2 G2 E2 | C2 E2 A2 E2 | D2 F2 A2 F2 |
+!mf! B,2 D2 G2 B2 | C2 E2 G2 c2 | C2 E2 A2 c2 | D2 F2 A2 d2 |
+[V:V4]
+!mf! G,3 A, B,2 G,2 | E,3 F, G,2 E,2 | A,,2 B,,2 C,2 E,2 | D,3 E, F,2 D,2 |
+G,2 F,2 E,2 D,2 | C,2 D,2 E,2 G,2 | A,2 G,2 F,2 E,2 | D,2 A,,2 D,,2 z2 |
+
+% [Section C] Bars 15-18: Dynamic Build & Rising Timpani Anticipation
+[V:V1]
+!mf! B2 ^c2 d2 e2 | f2 g2 a2 f2 | !f! g2 a2 b2 ^c'2 | d'6 z2 |
+[V:V2]
+!mf! G4 A4 | B4 d4 | !f! e4 ^c4 | d2 d2 d2 z2 |
+[V:V3] %%MIDI program 46
+!mf! G,DGB A,EA^c | B,FBd D,A,Df | !f! E,B,Eg A,,E,A^c | D,A,Df d'afd |
+[V:V4]
+!mf! G,,2 G,,2 A,,2 A,,2 | B,,2 B,,2 D,2 D,2 | !f! E,2 E,2 A,,2 A,,2 | D,2 D,2 D,2 C,2 |
+
+% [Section D] Bars 19-26: Triumphant Orchestral Tutti - Pushing Your Back Forward
+[V:V1] %%MIDI program 73
+!ff! d'3 b g2 d2 | =c'2 b2 a2 g2 | f3 g a2 f2 | g2 b2 d'4 |
+e'3 d' c'2 b2 | d'3 b g2 B2 | c2 e2 d2 f2 | g6 z2 |
+[V:V2]
+!ff! [Bd]3 [GB] [DG]2 [GB]2 | [G=c]2 [GB]2 [FA]2 [EG]2 | [FA]3 [GB] [Ac]2 [FA]2 | [GB]2 [Bd]2 [dg]4 |
+[ce]3 [Bd] [Ac]2 [GB]2 | [Bd]3 [Ac] [GB]2 [DG]2 | [EA]2 [Gc]2 [FA]2 [cd]2 | [GBd]6 z2 |
+[V:V3] %%MIDI program 48
+!ff! G,DGb g'd'bg | =C,G,=Ce =c'ge=c | D,A,Df d'afd | B,,F,Bd G,DGb |
+C,G,Ce A,,E,Ac | G,DGb E,B,Eg | A,,E,Ac D,A,Df | G,DGb d'bgd |
+[V:V4]
+!ff! G,,2 B,,2 D,2 G,2 | =C,2 E,2 G,2 E,2 | D,2 F,2 A,2 D,2 | B,,2 D,2 G,,2 B,,2 |
+C,2 E,2 A,,2 C,2 | B,,2 D,2 E,2 D,2 | C,2 A,,2 D,2 D,,2 | G,,2 D,2 G,2 z2 |
+
+% [Section E] Bars 27-30: Spirited Celebratory Dance - Walking Bass & Glockenspiel
+[V:V1] %%MIDI program 9
+!mf! b2 g2 d'2 b2 | c'2 a2 e'2 c'2 | b2 d'2 c'2 a2 | b2 g2 d2 z2 |
+[V:V2] %%MIDI program 60
+!mp! G4 B4 | A4 c4 | G4 F4 | G4 D2 z2 |
+[V:V3] %%MIDI program 48
+!mf! B,2 G2 D2 G2 | C2 A2 E2 A2 | D2 B2 D2 A2 | B,2 G2 D2 B,2 |
+[V:V4]
+!mf! G,2 A,2 B,2 G,2 | A,2 B,2 C2 A,2 | B,2 G,2 A,2 F,2 | G,2 D,2 G,,2 z2 |
+
+% [Section D'] Bars 31-34: Final Grand Restatement
+[V:V1] %%MIDI program 73
+!ff! e'3 d' c'2 b2 | d'3 b g2 d2 | e2 g2 f2 a2 | g6 z2 |
+[V:V2]
+!ff! [ce]3 [Bd] [Ac]2 [GB]2 | [Bd]3 [GB] [DG]2 [GB]2 | [Gc]2 [ce]2 [Ad]2 [df]2 | [GBg]6 z2 |
+[V:V3]
+!ff! C,G,Ce c'gec | G,DGb g'd'bg | C,G,Ce D,A,Df | G,DGb d'bgd |
+[V:V4]
+!ff! C,2 E,2 G,2 E,2 | B,,2 D,2 G,2 B,2 | C,2 E,2 D,2 D,,2 | G,,2 D,2 G,2 z2 |
+
+% [Section F] Bars 35-40: Noble Via Negativa Coda - Ascending Harp & Solo Horn Sustain
+[V:V1]
+!mp! g3 d B2 G2 | e3 c A4 | !p! d8- | d6 z2 | z8 | z8 |]
+[V:V2]
+!mp! B4 G4 | G4 F4 | !p! G8- | G8- | G6 z2 | z8 |]
+[V:V3] %%MIDI program 46
+!mp! G,DGB dBGD | C,G,CE D,A,DF | !p! G,DGB dBGD | G,DGB dgbd' | !pp! [G,DBg']8- | [G,DBg']8 |]
+[V:V4]
+!mp! G,,4 B,,4 | C,4 D,4 | !p! G,,8- | G,,8- | !pp! G,,8- | G,,8 |]
