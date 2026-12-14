@@ -1,0 +1,97 @@
+%abc-2.1
+X: 6
+T: Retirement - Trionfo d'Onore
+B: Studio Eortasmos Gateway Series (5 Celebratory Portals)
+C: Strategist Kongming & Huang Yueying
+O: Studio-Eortasmos-Kernel
+Z: Gateway II (Retirement & Career Legacy) / MIT License (Score Code) / Q47 Artistic Design
+M: 4/4
+L: 1/8
+Q: 1/4=100
+K: D % Concert Pitch: D Major <-> D Dorian (2 sharps: F#, C# - Key of Glory & Legacy)
+%%MIDI tuning 432
+%%score (V1) (V2) (V3) (V4)
+V:V1 name="Violins, Flute & Oboe" sname="Vln./Ww." clef=treble
+V:V2 name="French Horns & Trumpets" sname="Hn./Trp." clef=treble
+V:V3 name="Concert Harp" sname="Hrp." clef=treble
+V:V4 name="Violoncello Solo & Basses" sname="Vc./Cb." clef=bass
+
+% [0:00-0:19 Section A] Bars 1-6: Intimate Opening - Solo Cello, Harp & 3-Voice Counterpoint
+[V:V1] %%MIDI program 73
+z8 | z8 | z4 !p! A2 d2 |
+f3 e d2 A2 | B3 c d2 f2 | e6 z2 |
+[V:V2] %%MIDI program 60
+z8 | z8 | z8 |
+z8 | !pp! G4 F4 | E4 A4 |
+[V:V3] %%MIDI program 46
+!p! D,A,DF AFDA, | A,,E,A,C EACA, | B,,F,B,D FDB,F, |
+F,,C,F,A, CA,F,C, | G,,D,G,B, D,A,DF | A,,E,A,C EACA, |
+[V:V4] %%MIDI program 42
+!mp! D,4 F,2 A,2 | E,4 C,2 A,,2 | B,,3 C, D,2 F,2 |
+A,4 F,2 C,2 | G,,2 B,,2 D,2 F,2 | A,4 A,,2 z2 |
+
+% [0:19-0:58 Section B] Bars 7-14: Bel Canto Tribute - Sweeping Strings & Cello Counter-Line
+[V:V1] %%MIDI program 48
+!mf! f3 e d2 A2 | B2 d2 a2 f2 | g3 f e2 d2 | f4 e2 z2 |
+f2 a2 d'3 c' | b3 a g2 f2 | e2 g2 f2 e2 | d6 z2 |
+[V:V2]
+!mp! D4 F4 | G4 D4 | E4 G4 | A6 z2 |
+!mf! D4 F4 | G4 B4 | G4 A4 | F6 z2 |
+[V:V3]
+!mp! D,A,DF AFDA, | G,,D,G,B, D,A,DF | E,B,EG BGEB, | A,,E,A,C EACA, |
+!mf! D,A,DF B,,F,B,D | G,,D,G,B, DGBG | A,,E,A,C D,A,DF | D,A,DF AFDA, |
+[V:V4]
+!mf! D,2 F,2 A,2 F,2 | G,2 B,2 F,2 D,2 | E,2 G,2 B,2 G,2 | A,2 F,2 E,2 C,2 |
+D,2 F,2 B,,2 D,2 | G,,2 B,,2 D,2 G,2 | A,,2 C,2 D,2 A,,2 | D,2 A,,2 D,,2 z2 |
+
+% [0:58-1:36 Section C] Bars 15-20: Introspective D Dorian Monologue - Decades of Dedication
+[V:V1] [K:DDor] %%MIDI program 68
+z4 !p! A2 c2 | d3 c B2 A2 | G2 B2 A2 G2 |
+F4 E2 z2 | !mp! F2 A2 c2 B2 | A6 z2 |
+[V:V2] [K:DDor]
+z8 | z8 | z8 |
+z8 | !p! D4 G4 | E6 z2 |
+[V:V3] [K:DDor]
+!p! D,A,DF AFDA, | G,,D,G,B, DGBG, | C,G,CE GECG, |
+F,,C,F,A, A,,E,A,C | D,A,DF G,,D,G,B, | A,,E,A,^C EA^CA, |
+[V:V4] [K:DDor]
+!mp! D,3 E, F,2 A,2 | B,3 A, G,2 F,2 | E,3 F, G,2 E,2 |
+F,2 C,2 A,,4 | D,2 F,2 G,2 D,2 | A,4 A,,2 z2 |
+
+% [1:36-1:55 Section D] Bars 21-24: Courageous Resolve - Cascading Ostinato & Horn Swell
+[V:V1] [K:D] %%MIDI program 48
+!mf! F2 ^G2 A2 B2 | c2 d2 e2 c2 | !f! d2 e2 f2 ^g2 | a6 z2 |
+[V:V2] [K:D]
+!mf! D4 E4 | F4 A4 | !f! B4 ^G4 | A2 A2 A2 z2 |
+[V:V3] [K:D]
+!mf! D,A,DF E,B,E^G | F,CFA A,,E,Ac | !f! B,,F,Bd E,B,E^g | A,,E,Ac aecA |
+[V:V4] [K:D]
+!mf! D,2 D,2 E,2 E,2 | F,2 F,2 A,2 A,2 | !f! B,2 B,2 E,2 E,2 | A,2 A,2 A,2 G,2 |
+
+% [1:55-2:34 Section E] Bars 25-34: Standing Ovation Symphonic Tutti - Glorious Legacy
+[V:V1]
+!ff! a3 f d2 A2 | =g2 f2 e2 d2 | c3 d e2 c2 | d2 f2 a4 |
+b3 a g2 f2 | a3 f d2 F2 | G2 B2 A2 c2 | d3 e f2 a2 |
+b2 g2 a2 c'2 | d'6 z2 |
+[V:V2]
+!ff! [FA]3 [DF] [A,D]2 [DF]2 | [D=G]2 [DF]2 [CE]2 [B,D]2 | [CE]3 [DF] [EG]2 [CE]2 | [DF]2 [FA]2 [Ad]4 |
+[GB]3 [FA] [EG]2 [DF]2 | [FA]3 [EG] [DF]2 [A,D]2 | [B,E]2 [DG]2 [CE]2 [GA]2 | [DF]3 [EG] [FA]2 [Ad]2 |
+[GB]2 [Bd]2 [Ac]2 [ce]2 | [Adf]6 z2 |
+[V:V3]
+!ff! D,A,Df d'afd | =G,,D,=GB =gdB=G | A,,E,Ac aecA | F,,C,FA D,A,Df |
+G,,D,GB E,B,Eg | D,A,Df B,,F,Bd | E,B,Eg A,,E,Ac | D,A,Df B,,F,Bd |
+G,,D,GB A,,E,Ac | D,A,Df afdA |
+[V:V4]
+!ff! D,2 F,2 A,2 D2 | =G,,2 B,,2 D,2 B,,2 | A,,2 C,2 E,2 A,,2 | F,,2 A,,2 D,2 F,2 |
+G,,2 B,,2 E,,2 G,,2 | F,,2 A,,2 B,,2 A,,2 | G,,2 E,,2 A,,2 A,,,2 | D,,2 F,,2 B,,2 D,2 |
+G,,2 B,,2 A,,2 A,,,2 | D,,2 A,,2 D,2 z2 |
+
+% [2:34-2:53 Section F] Bars 35-40: Peaceful Via Negativa Coda - Solo Cello Final Bow
+[V:V1] %%MIDI program 73
+!mp! d3 A F2 D2 | B3 G E4 | !p! A8- | A6 z2 | z8 | z8 |]
+[V:V2]
+!mp! F4 D4 | D4 C4 | !p! D8- | D8- | D6 z2 | z8 |]
+[V:V3]
+!mp! D,A,DF AFDA, | G,,D,G,B, A,,E,A,C | !p! D,A,DF AFDA, | D,A,DF Adfa | !pp! [D,A,Fd']8- | [D,A,Fd']8 |]
+[V:V4]
+!mp! D,3 E, F,2 A,2 | G,4 A,2 A,,2 | !p! D,8- | D,8- | !pp! D,,8- | D,,8 |]
