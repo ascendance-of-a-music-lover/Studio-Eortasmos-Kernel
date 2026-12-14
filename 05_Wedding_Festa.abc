@@ -1,0 +1,99 @@
+%abc-2.1
+X: 5
+T: Wedding - Festa di Luce
+B: Studio Eortasmos Gateway Series (5 Celebratory Portals)
+C: Strategist Kongming & Huang Yueying
+O: Studio-Eortasmos-Kernel (https://github.com/ascendance-of-a-music-lover/Studio-Eortasmos-Kernel)
+Z: Gateway I (Wedding & Anniversaries) / MIT License (Score Code) / Q47 Artistic Design
+M: 4/4
+L: 1/8
+Q: 1/4=112
+K: A % Concert Pitch: A Major (3 sharps: F#, C#, G# - Brilliant String & Bell Resonance)
+%%MIDI tuning 432
+%%score (V1) (V2) (V3) (V4)
+V:V1 name="Violins, Woodwinds & Bells" sname="Vln./Ww." clef=treble
+V:V2 name="French Horns & Trumpets" sname="Hn./Trp." clef=treble
+V:V3 name="Concert Harp & Pizzicato" sname="Hrp./Pizz." clef=treble
+V:V4 name="Violoncello Solo & Basses" sname="Vc./Cb." clef=bass
+
+% [Section A] Bars 1-6: Sunlit Piazza Fanfare & Sparkling Wedding Bells
+[V:V1] %%MIDI program 48
+z4 !f! e2 a2 | c'3 b a2 e2 | f2 a2 d'2 c'2 |
+b6 e2 | a2 c'2 e'2 c'2 | b4 e'2 z2 |
+[V:V2] %%MIDI program 60
+!f! E2 A2 B2 c2 | e6 c2 | d3 e f2 d2 |
+e4 B2 E2 | A2 c2 e2 a2 | g4 b2 z2 |
+[V:V3] %%MIDI program 46
+!mf! A,EAc ecAE | A,EAc ecAE | D,A,DF AFDA, |
+E,B,EG BGEB, | A,EAc ecAE | E,B,EG eBGE |
+[V:V4] %%MIDI program 42
+!f! A,,2 A,2 G,,2 G,2 | F,,2 F,2 E,,2 E,2 | D,2 F,2 B,,2 D,2 |
+E,2 G,2 B,2 E,2 | A,,2 C,2 E,2 A,2 | E,2 B,,2 E,,2 z2 |
+
+% [Section B] Bars 7-14: Bel Canto Duet - Solo Cello & Woodwinds Interweaving
+[V:V1] %%MIDI program 73
+z4 !mp! c2 e2 | f3 e c2 A2 | d3 e f2 a2 | g6 e2 |
+a3 g f2 e2 | d2 f2 e2 c2 | B2 d2 c2 B2 | A6 z2 |
+[V:V2]
+z8 | z8 | !p! D4 F4 | E6 z2 |
+!mp! C4 F4 | D4 E4 | D4 E4 | C6 z2 |
+[V:V3]
+!mp! A,EAc ecAE | F,CFA cAFC | D,A,DF AFDA, | E,B,EG BGEB, |
+F,CFA cAFC | D,A,DF A,EAc | B,,F,B,D E,B,EG | A,EAc ecAE |
+[V:V4]
+!mf! A,3 B, C2 A,2 | F,3 G, A,2 F,2 | D,2 F,2 A,2 D2 | B,3 A, G,2 E,2 |
+F,2 A,2 C2 A,2 | B,,2 D,2 C,2 A,,2 | D,2 B,,2 E,2 E,,2 | A,,2 E,2 A,2 z2 |
+
+% [Section C] Bars 15-18: Rossini-Style Crescendo & Lydian Lift (D#)
+[V:V1] %%MIDI program 48
+!mf! c2 ^d2 e2 f2 | g2 a2 b2 g2 | !f! a2 b2 c'2 ^d'2 | e'6 z2 |
+[V:V2]
+!mf! A4 B4 | c4 e4 | !f! f4 ^d4 | e2 e2 e2 z2 |
+[V:V3]
+!mf! A,EAc B,FB^d | C,G,Ce E,B,Eg | !f! F,CFa B,,F,B^d | E,B,Eg e'bge |
+[V:V4]
+!mf! A,,2 A,,2 B,,2 B,,2 | C,2 C,2 E,2 E,2 | !f! F,2 F,2 B,,2 B,,2 | E,2 E,2 E,2 D,2 |
+
+% [Section D] Bars 19-26: Grand Italian Festa Tutti - Shower of Blessings
+[V:V1]
+!ff! e'3 c' a2 e2 | =d'2 c'2 b2 a2 | g3 a b2 g2 | a2 c'2 e'4 |
+f'3 e' d'2 c'2 | e'3 c' a2 c2 | d2 f2 e2 g2 | a6 z2 |
+[V:V2]
+!ff! [ce]3 [Ac] [EA]2 [Ac]2 | [A=d]2 [Ac]2 [GB]2 [FA]2 | [GB]3 [Ac] [Bd]2 [GB]2 | [Ac]2 [ce]2 [ea]4 |
+[df]3 [ce] [Bd]2 [Ac]2 | [ce]3 [Bd] [Ac]2 [EA]2 | [FB]2 [Ad]2 [GB]2 [de]2 | [Ace]6 z2 |
+[V:V3]
+!ff! A,EAa a'e'c'a | =D,A,=Df =d'af=d | E,B,Eg e'bge | C,G,Ce A,EAa |
+D,A,Df B,,F,Bd | A,EAa F,CFa | B,,F,Bd E,B,Eg | A,EAa e'c'ae |
+[V:V4]
+!ff! A,,2 C,2 E,2 A,2 | =D,2 F,2 A,2 F,2 | E,2 G,2 B,2 E,2 | C,2 E,2 A,,2 C,2 |
+D,2 F,2 B,,2 D,2 | C,2 E,2 F,2 E,2 | D,2 B,,2 E,2 E,,2 | A,,2 E,2 A,2 z2 |
+
+% [Section E] Bars 27-30: Sunlit Piazza Dance - Agile Pizzicato & Glockenspiel
+[V:V1] %%MIDI program 9
+!mf! c'2 a2 e'2 c'2 | d'2 b2 f'2 d'2 | c'2 e'2 d'2 b2 | c'2 a2 e2 z2 |
+[V:V2]
+!mp! A4 c4 | B4 d4 | A4 G4 | A4 E2 z2 |
+[V:V3] %%MIDI program 45
+!mf! C2 A2 E2 A2 | D2 B2 F2 B2 | E2 c2 E2 B2 | C2 A2 E2 C2 |
+[V:V4] %%MIDI program 42
+!mf! A,2 B,2 C2 A,2 | B,2 C2 D2 B,2 | C2 A,2 B,2 G,2 | A,2 E,2 A,,2 z2 |
+
+% [Section D'] Bars 31-34: Glorious Orchestral Restatement
+[V:V1] %%MIDI program 48
+!ff! f'3 e' d'2 c'2 | e'3 c' a2 e2 | f2 a2 g2 b2 | a6 z2 |
+[V:V2]
+!ff! [df]3 [ce] [Bd]2 [Ac]2 | [ce]3 [Ac] [EA]2 [Ac]2 | [Ad]2 [df]2 [Be]2 [eg]2 | [Aca]6 z2 |
+[V:V3] %%MIDI program 46
+!ff! D,A,Df d'afd | A,EAa a'e'c'a | D,A,Df E,B,Eg | A,EAa e'c'ae |
+[V:V4]
+!ff! D,2 F,2 A,2 F,2 | C,2 E,2 A,2 C,2 | D,2 F,2 E,2 E,,2 | A,,2 E,2 A,2 z2 |
+
+% [Section F] Bars 35-40: Starlit Via Negativa Coda - Lingering Horn & Harp
+[V:V1]
+!mp! a3 e c2 A2 | f3 d B4 | !p! e8- | e6 z2 | z8 | z8 |]
+[V:V2]
+!mp! c4 A4 | A4 G4 | !p! A8- | A8- | A6 z2 | z8 |]
+[V:V3]
+!mp! A,EAc ecAE | D,A,DF E,B,EG | !p! A,EAc ecAE | A,EAc eac'e' | !pp! [A,Eca']8- | [A,Eca']8 |]
+[V:V4]
+!mp! A,,4 C,4 | D,4 E,4 | !p! A,,8- | A,,8- | !pp! A,,8- | A,,8 |]
