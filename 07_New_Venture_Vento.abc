@@ -1,0 +1,91 @@
+%abc-2.1
+X: 7
+T: New Venture - Vento d'Oro
+B: Studio Eortasmos Gateway Series (5 Celebratory Portals)
+C: Strategist Kongming & Huang Yueying
+O: Studio-Eortasmos-Kernel
+Z: Gateway III (New Venture, Promotion & Graduation) / MIT License (Score Code) / Q47 Artistic Design
+M: 4/4
+L: 1/8
+Q: 1/4=122
+K: G % Concert Pitch: G Major with G Lydian Modal Lift (^c)
+%%MIDI tuning 432
+%%score (V1) (V2) (V3) (V4)
+V:V1 name="Flute, Oboe & Violins" sname="Ww./Vln." clef=treble
+V:V2 name="French Horns & Trumpets" sname="Hn./Trp." clef=treble
+V:V3 name="Concert Harp & Spiccato" sname="Hrp./Str." clef=treble
+V:V4 name="Bassoon, Cello & Basses" sname="Bsn./Vc." clef=bass
+
+% [0:00-0:22 Section A] Bars 1-6: Sparkling Overture - Blank Sketchbook & Lydian Lift
+[V:V1] %%MIDI program 73
+z4 !mp! d2 g2 | f3 e d2 B2 | e3 d ^c2 A2 |
+B2 d2 g4 | !mf! a3 g f2 d2 | e2 ^c2 d4 |
+[V:V2] %%MIDI program 60
+z8 | z8 | !p! A4 E4 |
+G4 B4 | !mp! A4 B4 | A4 A2 z2 |
+[V:V3] %%MIDI program 46
+!mp! G,DGB dBGD | B,,F,B,D FDB,F, | A,,E,A,^C EA^CA, |
+G,DGB dBGD | !mf! D,A,DF B,,F,B,D | A,,E,A,^C D,A,DF |
+[V:V4] %%MIDI program 42
+!p! G,,4 D,4 | B,,4 F,4 | A,,4 E,4 |
+G,,4 B,,4 | !mp! D,4 B,,4 | A,,4 D,2 C,2 |
+
+% [0:22-1:00 Section B] Bars 7-14: First Vento d'Oro Tutti - Heroic Brass & Driving Spiccato
+[V:V1] %%MIDI program 48
+!f! b3 a g2 d2 | e2 g2 =c'2 b2 | a3 g f2 d2 | g2 b2 d'4 |
+e'3 d' c'2 b2 | d'3 b g2 d2 | e2 g2 f2 a2 | g6 z2 |
+[V:V2]
+!f! [GB]3 [FA] [DG]2 [GB]2 | [EG]2 [Gc]2 [ce]2 [Bd]2 | [Ac]3 [GB] [FA]2 [DF]2 | [GB]2 [Bd]2 [dg]4 |
+[ce]3 [Bd] [Ac]2 [GB]2 | [Bd]3 [GB] [DG]2 [GB]2 | [Gc]2 [ce]2 [Ad]2 [df]2 | [GBd]6 z2 |
+[V:V3] %%MIDI program 48
+!f! B,2 D2 G2 D2 | =C2 E2 G2 E2 | D2 F2 A2 F2 | B,2 D2 G2 B2 |
+C2 E2 A2 E2 | B,2 D2 G2 D2 | C2 E2 D2 F2 | G,2 B,2 G2 z2 |
+[V:V4]
+!f! G,,2 B,,2 D,2 G,2 | =C,2 E,2 G,2 E,2 | D,2 F,2 A,2 D,2 | G,,2 B,,2 D,2 G,2 |
+C,2 E,2 A,,2 C,2 | B,,2 D,2 E,2 B,,2 | C,2 A,,2 D,2 D,,2 | G,,2 D,2 G,2 z2 |
+
+% [1:00-1:36 Section C] Bars 15-24: Polyphonic Counterpoint - Woodwind Debate & Harp Grid
+[V:V1] %%MIDI program 68
+!mp! d2 B2 e2 d2 | c2 A2 d2 c2 | B2 G2 c2 B2 | A3 G F2 D2 |
+!mf! G2 B2 A2 ^c2 | B2 d2 ^c2 e2 | d2 f2 e2 g2 |
+!f! f2 a2 g2 ^c'2 | d'3 ^c' b2 a2 | a4 d'2 z2 |
+[V:V2]
+z8 | z4 !p! F4 | G4 E4 | D6 z2 |
+!mp! D4 E4 | F4 G4 | !mf! A4 B4 |
+!f! A4 ^c4 | d4 e4 | f4 a2 z2 |
+[V:V3] %%MIDI program 46
+!mp! G,DGB E,B,EG | A,,E,A,C D,A,DF | G,DGB C,G,CE | D,A,DF AFDA, |
+!mf! G,DGB A,,E,A,^C | B,,F,B,D A,,E,A,^C | D,A,DF E,B,EG |
+!f! D,A,Df A,,E,A^c | B,,F,Bd E,B,Eg | D,A,Df d'afd |
+[V:V4] %%MIDI program 70
+!mp! G,2 B,2 E,2 G,2 | A,2 G,2 F,2 D,2 | G,2 F,2 E,2 C,2 | D,2 E,2 F,2 A,2 |
+!mf! B,2 G,2 ^C2 A,2 | D2 B,2 A,2 G,2 | F,2 D,2 G,2 E,2 |
+!f! A,2 F,2 E,2 A,,2 | B,,2 D,2 G,2 E,2 | D,2 A,,2 D,,2 C,2 |
+
+% [1:36-2:24 Section D] Bars 25-34: Architectural Zenith - Grand Symphonic Tutti
+[V:V1] %%MIDI program 48
+!ff! d'3 b g2 d2 | e'3 d' =c'2 b2 | a3 b c'2 a2 | b2 d'2 g'4 |
+e'3 d' c'2 g2 | d'3 b g2 d2 | e2 g2 a2 f2 |
+b3 a g2 d2 | e2 c'2 a2 f2 | g6 z2 |
+[V:V2]
+!ff! [Bd]3 [GB] [DG]2 [GB]2 | [ce]3 [Bd] [A=c]2 [GB]2 | [FA]3 [GB] [Ac]2 [FA]2 | [GB]2 [Bd]2 [dg]4 |
+[ce]3 [Bd] [Gc]2 [EG]2 | [Bd]3 [GB] [DG]2 [GB]2 | [Gc]2 [ce]2 [Ad]2 [df]2 |
+[Bd]3 [Ac] [GB]2 [DG]2 | [Gc]2 [ce]2 [Ad]2 [df]2 | [GBg]6 z2 |
+[V:V3] %%MIDI program 46
+!ff! G,DGb g'd'bg | =C,G,=Ce =c'ge=c | D,A,Df d'afd | B,,F,Bd G,DGb |
+C,G,Ce c'gec | G,DGb d'bgd | C,G,Ce D,A,Df |
+E,B,Eg B,,F,Bd | C,G,Ce D,A,Df | G,DGb d'bgd |
+[V:V4] %%MIDI program 42
+!ff! G,,2 B,,2 D,2 G,2 | =C,2 E,2 G,2 E,2 | D,2 F,2 A,2 D,2 | B,,2 D,2 G,,2 B,,2 |
+C,2 E,2 G,2 C,2 | B,,2 D,2 G,2 B,,2 | C,2 A,,2 D,2 D,,2 |
+E,,2 G,,2 B,,2 D,2 | C,2 A,,2 D,2 D,,2 | G,,2 D,2 G,2 z2 |
+
+% [2:24-2:53 Section E] Bars 35-40: Twilight Studio Via Negativa Coda - Solo Oboe & Horn
+[V:V1] %%MIDI program 68
+!mp! d3 B G2 E2 | c3 B A2 G2 | !p! B3 A G2 D2 | G8- | G6 z2 | z8 |]
+[V:V2]
+!mp! G4 E4 | E4 D4 | !p! D4 B,4 | D8- | D6 z2 | z8 |]
+[V:V3]
+!mp! G,DGB E,B,EG | C,G,CE D,A,DF | !p! G,DGB dBGD | G,DGB dgbd' | !pp! [G,DBg']8- | [G,DBg']8 |]
+[V:V4] %%MIDI program 48
+!mp! G,,4 E,,4 | C,,4 D,,4 | !p! G,,,8- | G,,,8- | !pp! G,,,8- | G,,,8 |]
