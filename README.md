@@ -13,19 +13,16 @@
 
 `Studio-Eortasmos-Kernel` is the fourth foundational open-source score repository in our acoustic ecosystem, dedicated to **Studio Eortasmos** (*εορτασμός*: dignified celebration and ceremonial commemoration).
 
-This 4-movement chamber and orchestral suite is specifically engineered as background music for **presenting, unveiling, and reading aloud bespoke digital monuments** celebrating weddings, anniversaries, retirements, and new life chapters.
-
-### Core Musical & Psychoacoustic Principles
 1. **Spiral Temporal Progression (`Present ➔ Past ➔ Future ➔ And Now`):**  
-   Rather than a linear timeline, the suite honors the listener's immediate courage (*Present*), embraces past hardships as polished pride (*Past*), opens a starlit creative horizon (*Future*), and propels confident action (*And Now*).
+   The core 4-movement chamber suite honors the listener's immediate courage (*Present*), embraces past hardships as polished pride (*Past*), opens a starlit creative horizon (*Future*), and propels confident action (*And Now*).
 2. **Vocal Formant Preservation (*Via Negativa* Spectral Space):**  
    To prevent energetic masking of the human speaking voice (1,000 Hz – 3,500 Hz vocal formant band) during ceremonial readings, the orchestration prioritizes fast-decaying plucked strings (concert harp), warm low-register foundations (violoncello, trombone, French horn), and airy upper overtones (flute, glockenspiel).
 3. **Antifragile Modal Resolution (`(-3) × (-3) = +9`):**  
-   Constraint and past tension are represented through dignified modal color (**E Dorian** in Movement II), lifted via raised-fourth luminosity (**G Lydian**, `C#` in Movement III), and resolved into propulsive **G Major** orchestral tutti (Movement IV).
+   Constraint and past tension are represented through dignified modal color (**E Dorian** in Movement II), lifted via raised-fourth luminosity (**G Lydian**, `C#` in Movement III), and resolved into propulsive **G Major** orchestral tutti (Movement IV), alongside Mediterranean *Bel Canto* and *Rossini-style* celebratory expansion across the 5 Gateway works.
 
 ---
 
-## 🎼 2. Complete 4-Movement Catalog (`A = 432 Hz`)
+## 🎼 2. Core 4-Movement Ceremonial Suite (`A = 432 Hz`)
 
 | Track | File Name | Official Title | Key / Mode | Meter & Tempo | Temporal Axis & Musical Architecture |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -36,7 +33,21 @@ This 4-movement chamber and orchestral suite is specifically engineered as backg
 
 ---
 
-## 🔗 3. Ecosystem Cross-Reference (4-Repository Open-Source Network)
+## 🇮🇹 3. Ceremonial Gateway Series — 5 Dedicated Milestone Portals (`A = 432 Hz`)
+
+Inspired by the radiant, expressive *Bel Canto* and orchestral *Festa* spirit of Italian celebratory traditions (100% pure instrumental orchestration), these dedicated compositions accompany each milestone gateway of Studio Eortasmos:
+
+| Track | File Name | Gateway Portal | Key / Mode | Meter & Tempo | Musical Design & Ceremonial Atmosphere |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **05** | `05_Wedding_Festa.abc` | [**Wedding & Anniversaries**](https://eortasmos.jimdofree.com/wedding/) | A Major | 4/4 / 112 BPM | **Festa di Luce:** Sunlit piazza brass fanfares, wedding bells, *Bel Canto* cello-woodwind duet, Rossini-style crescendo (`D#` Lydian lift), and playful pizzicato dance. |
+| **06** | *(In Production)* | [**Retirement & Career Legacy**](https://eortasmos.jimdofree.com/retirement/) | D Dorian ➔ D Major | 4/4 / 96 BPM | **Standing Ovation & Triumph:** Honoring decades of dedication with noble counterpoint and triumphant brass applause. |
+| **07** | *(In Production)* | [**New Venture, Promotion & Graduation**](https://eortasmos.jimdofree.com/new-venture/) | G Lydian ➔ G Major | 4/4 / 122 BPM | **Voyage into Golden Winds:** Energetic concerto-grosso spiccato and soaring trumpets propelling bold new beginnings. |
+| **08** | *(In Production)* | [**Fresh Start & New Dawn**](https://eortasmos.jimdofree.com/fresh-start/) | C Lydian ➔ C Major | 4/4 / 108 BPM | **Tuscan Dawn & Liberation:** Pure C Major morning clarity illuminated by Lydian radiance, flute, acoustic guitar, and harp. |
+| **09** | *(In Production)* | [**Heartfelt Gratitude**](https://eortasmos.jimdofree.com/gratitude/) | F Major | 3/4 / 78 BPM | **Embrace of Grazie:** Warm triple-meter *Bel Canto* duet for solo violin and violoncello honoring parents, mentors, and lifelong benefactors. |
+
+---
+
+## 🔗 4. Ecosystem Cross-Reference (4-Repository Open-Source Network)
 
 All `.abc` scores are lightweight plain-text files designed for universal accessibility, archival longevity, and ultra-low-bandwidth environments:
 
@@ -47,7 +58,7 @@ All `.abc` scores are lightweight plain-text files designed for universal access
 
 ---
 
-## ⚖️ 4. Dual-Layered IP Boundary & Q47 Compliance Statement
+## ⚖️ 5. Dual-Layered IP Boundary & Q47 Compliance Statement
 
 - **Dual-Layered IP Model:** All `.abc` notation files and structural documentation in this repository are released under the **MIT License** (`LICENSE`). Commercial master audio recordings, visual emblems, trademarks, and proprietary operational workflows remain **All Rights Reserved** (`LICENSE_SCOPE.md`).
 - **Q47 Non-Medical Artistic Standard:** Conducted under our private internal governance standard (Q47 Framework). All A=432Hz tunings, BPM structures, and psychoacoustic descriptions represent purely artistic, ceremonial, and sensory experience designs—never medical, clinical, or therapeutic treatments (`DISCLAIMER.md`).
