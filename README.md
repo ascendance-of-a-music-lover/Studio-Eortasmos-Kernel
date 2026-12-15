@@ -43,7 +43,7 @@ Inspired by the radiant, expressive *Bel Canto* and orchestral *Festa* spirit of
 | **06** | `06_Retirement_Trionfo.abc` | [**Retirement & Career Legacy**](https://eortasmos.jimdofree.com/retirement/) | D Dorian ➔ D Major | 4/4 / 100 BPM | **Standing Ovation & Triumph:** Honoring decades of dedication with noble counterpoint and triumphant brass applause. |
 | **07** | `07_New_Venture_Vento.abc` | [**New Venture, Promotion & Graduation**](https://eortasmos.jimdofree.com/new-venture/) | G Lydian ➔ G Major | 4/4 / 122 BPM | **Voyage into Golden Winds:** Energetic concerto-grosso spiccato and soaring trumpets propelling bold new beginnings. |
 | **08** | `08_Fresh_Start_Alba.abc` | [**Fresh Start & New Dawn**](https://eortasmos.jimdofree.com/fresh-start/) | C Lydian ➔ C Major | 4/4 / 108 BPM | **Tuscan Dawn & Liberation:** Pure C Major morning clarity illuminated by Lydian radiance, flute, acoustic guitar, and harp. |
-| **09** | *(In Production)* | [**Heartfelt Gratitude**](https://eortasmos.jimdofree.com/gratitude/) | F Major | 3/4 / 78 BPM | **Embrace of Grazie:** Warm triple-meter *Bel Canto* duet for solo violin and violoncello honoring parents, mentors, and lifelong benefactors. |
+| **09** | `09_Gratitude_Grazie.abc` | [**Heartfelt Gratitude**](https://eortasmos.jimdofree.com/gratitude/) | F Major | 3/4 / 75 BPM | **Embrace of Grazie:** Warm triple-meter *Bel Canto* duet for solo violin and violoncello honoring parents, mentors, and lifelong benefactors. |
 
 ---
 
