@@ -1,0 +1,88 @@
+%abc-2.1
+X: 8
+T: Fresh Start - Alba Serena
+B: Studio Eortasmos Gateway Series (5 Celebratory Portals)
+C: Strategist Kongming & Huang Yueying
+O: Studio-Eortasmos-Kernel
+Z: Gateway IV (Fresh Start & New Dawn) / MIT License (Score Code) / Q47 Artistic Design
+M: 4/4
+L: 1/8
+Q: 1/4=108
+K: C % Concert Pitch: Pure C Major (0 sharps/flats - Blank Canvas) with C Lydian Lift (^F)
+%%MIDI tuning 432
+%%score (V1) (V2) (V3) (V4)
+V:V1 name="Flute, Oboe & Violins" sname="Ww./Vln." clef=treble
+V:V2 name="French Horns & Trumpets" sname="Hn./Trp." clef=treble
+V:V3 name="Concert Harp & Classical Guitar" sname="Hrp./Gtr." clef=treble
+V:V4 name="Violoncello Solo & Basses" sname="Vc./Cb." clef=bass
+
+% [0:00-0:24 Section A] Bars 1-6: Tuscan Dawn - Harp, Guitar & Airy Solo Flute
+[V:V1] %%MIDI program 73
+z8 | z4 !mp! G2 c2 | e3 d c2 G2 |
+A2 c2 G4 | A3 B c2 e2 | d6 z2 |
+[V:V2] %%MIDI program 60
+z8 | z8 | z8 |
+z8 | !pp! F4 E4 | D4 G2 z2 |
+[V:V3] %%MIDI program 46
+!p! C,G,CE GECG, | C,G,CE GECG, | A,,E,A,C EACA, |
+F,,C,F,A, C,G,CE | F,,C,F,A, A,,E,A,C | G,,D,G,B, DGBG |
+[V:V4] %%MIDI program 42
+!pp! C,,8 | C,,8 | A,,,8 |
+F,,4 E,,4 | F,,4 A,,4 | G,,6 z2 |
+
+% [0:24-1:00 Section B] Bars 7-14: Driving Spiccato & Soulful Solo Cello Counterpoint
+[V:V1] %%MIDI program 48
+!mf! e3 d c2 G2 | A2 c2 f2 e2 | d3 c B2 G2 | c2 e2 g4 |
+a3 g f2 e2 | d2 f2 e2 c2 | A2 d2 B2 d2 | c6 z2 |
+[V:V2]
+!mp! C4 E4 | F4 C4 | D4 G4 | E4 C2 z2 |
+!mf! F4 A4 | G4 E4 | F4 G4 | E6 z2 |
+[V:V3] %%MIDI program 24
+!mf! E2 G2 c2 G2 | F2 A2 c2 A2 | D2 G2 B2 G2 | E2 G2 c2 e2 |
+F2 A2 c2 f2 | D2 G2 E2 G2 | F2 A2 D2 G2 | C,G,CE G2 z2 |
+[V:V4]
+!mf! C,3 D, E,2 C,2 | F,3 G, A,2 F,2 | G,2 F,2 E,2 D,2 | C,2 D,2 E,2 G,2 |
+F,2 A,2 C2 A,2 | B,,2 D,2 C,2 E,2 | D,2 F,2 G,2 G,,2 | C,2 G,,2 C,,2 z2 |
+
+% [1:00-1:36 Section C] Bars 15-22: Crystalline C Lydian Bridge (Raised 4th ^F) & Bells
+[V:V1] %%MIDI program 9
+!mp! c2 e2 ^f2 g2 | b4 g2 e2 | a3 g ^f2 d2 | g3 a b4 |
+%%MIDI program 48
+!mf! c'3 b a2 ^f2 | g2 b2 d'2 b2 | !f! c'2 d'2 e'2 ^f'2 | g'6 g2 |
+[V:V2]
+!p! C4 D4 | E4 G4 | D4 ^F4 | G6 z2 |
+!mf! D4 ^F4 | E4 G4 | !f! A4 ^F4 | G2 G2 G2 z2 |
+[V:V3] %%MIDI program 46
+!mp! C,G,CE ^FDGD | E,B,EG BGEB, | D,A,D^F AFDA, | G,,D,G,B, DGBG, |
+!mf! D,A,D^F AFDA, | E,B,EG G,,D,G,B, | !f! A,,E,A,C D,A,D^F | G,,D,G,B, DGBd |
+[V:V4]
+!mp! C,4 D,4 | E,4 B,,4 | D,4 A,,4 | G,,4 B,,4 |
+!mf! D,2 ^F,2 A,2 D,2 | E,2 G,2 B,,2 D,2 | !f! A,,2 C,2 D,2 ^F,2 | G,2 D,2 G,,2 F,,2 |
+
+% [1:36-2:24 Section D] Bars 23-32: Radiant C Major Symphonic Tutti - Pure Liberation
+[V:V1]
+!ff! e'3 d' c'2 g2 | =f'3 e' d'2 c'2 | b3 c' d'2 g2 | c'2 e'2 g'4 |
+a'3 g' f'2 e'2 | g'3 e' c'2 g2 | a2 c'2 b2 d'2 |
+e'3 d' c'2 g2 | a2 c'2 d'2 b2 | c'6 z2 |
+[V:V2]
+!ff! [EG]3 [DF] [CE]2 [EG]2 | [A=f]3 [Ge] [Fd]2 [Ec]2 | [DB]3 [Ec] [Fd]2 [DB]2 | [Ec]2 [Ge]2 [cg]4 |
+[Fa]3 [Eg] [Df]2 [Ce]2 | [Eg]3 [Ce] [G,c]2 [CE]2 | [CF]2 [FA]2 [DG]2 [GB]2 |
+[EG]3 [DF] [CE]2 [EG]2 | [CF]2 [FA]2 [DG]2 [GB]2 | [EGc]6 z2 |
+[V:V3]
+!ff! C,G,Ce c'gec | =F,,C,=FA =fcAF | G,,D,GB gdBG | A,,E,Ac C,G,Ce |
+F,,C,FA f'c'af | C,G,Ce c'gec | F,,C,FA G,,D,GB |
+A,,E,Ac E,B,Eg | F,,C,FA G,,D,GB | C,G,Ce g'ec'g |
+[V:V4]
+!ff! E,,2 G,,2 C,2 E,2 | =F,,2 A,,2 C,2 A,,2 | G,,2 B,,2 D,2 G,,2 | A,,2 E,,2 C,,2 E,,2 |
+F,,2 A,,2 C,2 F,2 | E,,2 G,,2 C,2 E,,2 | F,,2 D,,2 G,,2 G,,,2 |
+A,,2 E,,2 G,,2 E,,2 | F,,2 D,,2 G,,2 G,,,2 | C,,2 G,,2 C,2 z2 |
+
+% [2:24-2:53 Section E] Bars 33-38: Serene Via Negativa Coda - Solo Oboe, Guitar & Harp
+[V:V1] %%MIDI program 68
+!mp! g3 e c2 A2 | f3 e d4 | !p! e3 d c2 G2 | c8- | c6 z2 | z8 |]
+[V:V2]
+!p! E4 C4 | C4 B,4 | !pp! C8- | C8- | C6 z2 | z8 |]
+[V:V3]
+!mp! C,G,CE A,,E,A,C | F,,C,F,A, G,,D,G,B, | !p! C,G,CE GECG, | C,G,CE Gceg | !pp! [C,G,Ec']8- | [C,G,Ec']8 |]
+[V:V4]
+!mp! C,4 A,,4 | F,,4 G,,4 | !p! C,,8- | C,,8- | !pp! C,,8- | C,,8 |]
